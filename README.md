@@ -49,7 +49,7 @@ Notre étude combine **données quantitatives** (scraping, analyses statistiques
 ##  Structure du projet  
 
 📁 datasets/ → Datasets scrappés et construits (films, musiques, tendances)  
-📁 src/ → Notebooks du scrapping et d'analyses dispatchés en différents dossiers
+📁 src/ → Notebooks du scrapping et d'analyses dispatchés en différents dossiers  
 📄 DALAS_rapport.pdf → Rapport complet du projet  
 
 
