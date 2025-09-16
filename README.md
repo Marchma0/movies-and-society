@@ -6,7 +6,7 @@
 
 ---
 
-## 📌 Description  
+## Description  
 Le cinéma n’est pas seulement un art du divertissement, il est aussi un **reflet des préoccupations sociales** et un **levier de transformation culturelle**.  
 Ce projet analyse la **relation réciproque entre société et cinéma** :  
 - Comment les évolutions sociales, politiques et culturelles influencent-elles les récits cinématographiques ?  
