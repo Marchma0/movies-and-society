@@ -48,10 +48,10 @@ Notre étude combine **données quantitatives** (scraping, analyses statistiques
 
 ##  Structure du projet  
 
-📁 data/ → Données scrappées (films, musiques, tendances)
-📁 notebooks/ → Analyses Jupyter Notebook
-📁 src/ → Scripts Python (scraping, NLP, clustering, reco)
-📄 DALAS_rapport.pdf → Rapport complet du projet
+📁 data/ → Données scrappées (films, musiques, tendances)  
+📁 notebooks/ → Analyses Jupyter Notebook  
+📁 src/ → Scripts Python (scraping, NLP, clustering, reco)  
+📄 DALAS_rapport.pdf → Rapport complet du projet  
 
 
 
