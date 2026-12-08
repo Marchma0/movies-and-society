@@ -1,0 +1,10 @@
+# Jeton Spotify créé par spotipy
+.cache
+
+# Fichiers intermédiaires du scraping
+notebooks/scraping/*.txt
+notebooks/scraping/*.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
